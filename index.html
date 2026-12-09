@@ -1,42 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FitFactory</title>
     <!-- linking style sheet -->
-     <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./style.css" />
     <!-- favIcon -->
-     <link rel="icon" href="./images/images.png">
+    <link rel="icon" href="./images/images.png" />
     <!-- font awesome -->
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <!-- google fonts -->
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-</head>
-<body>
-    <!-- navbar -->
-     <nav class="navbar">
-        <!-- icon and name -->
-       <a class="brand" href="#">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <!-- icon and name -->
+      <a class="brand" href="#">
         <i class="fa-solid fa-dumbbell"></i>
         <span class="brandName">FIT FACTORY</span>
-    </a>
-       <!-- search box -->
-         <form class="searchBox">
-            <input class="searchIn" type="search" placeholder="Search products" aria-label="Search products">
-            <button class="searchButton" type="submit" aria-label="Search">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            </button>
-         </form>
-        <!-- nav links -->
-         <ul class="navLinks">
-            <li class="links"><a class="link" href="#">Clothing</a></li>
-            <li class="links"><a class="link" href="#">Supplements</a></li>
-            <li class="links"><a class="link" href="#">Accessories</a></li>
-            <li class="links"><a class="link" href="#">Equipment</a></li>
-         </ul>
-     </nav>
-</body>
+      </a>
+
+      <!-- nav links -->
+      <ul class="navLinks">
+        <li class="links"><a class="link active" href="#">Home</a></li>
+        <!-- dropdown -->
+        <li class="links dropdown">
+          <a class="link" href="#"
+            >Shop <i class="fa-solid fa-chevron-down"></i
+          ></a>
+          <ul class="dropMenu">
+            <li><a href="#">Creatine</a></li>
+            <li><a href="#">Protein Powder</a></li>
+            <li><a href="#">Hand Gloves</a></li>
+            <li><a href="#">Shaker Bottles</a></li>
+          </ul>
+        </li>
+        <!-- dropdown -->
+        <li class="links dropdown">
+          <a class="link" href="#"
+            >Categories <i class="fa-solid fa-chevron-down"></i
+          ></a>
+          <ul class="dropMenu">
+            <li><a href="#">Clothing</a></li>
+            <li><a href="#">Supplements</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Equipment</a></li>
+          </ul>
+        </li>
+        <li class="links"><a class="link" href="#">About</a></li>
+        <li class="links"><a class="link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- search box -->
+      <form class="searchBox">
+        <!-- search -->
+        <input
+          class="searchIn"
+          type="search"
+          placeholder="Search products"
+          aria-label="Search products"
+        />
+        <!-- search button -->
+        <button class="searchButton" type="submit" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <!-- account and cart -->
+      <div class="navIcons">
+        <!-- account -->
+        <a href="#" class="navIcon" aria-label="Account"
+          ><i class="fa-regular fa-user"></i
+        ></a>
+        <!-- cart -->
+        <a href="#" class="navIcon" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero">
+      <div class="heroContent">
+        <!-- hero content -->
+        <p class="heroTag">
+          TRAIN <span>•</span> LIFT <span>•</span> LIVE BETTER
+        </p>
+        <h1 class="heroTitle">
+          Your <span class="highlight">Fitness</span> Journey <br />
+          Starts <span class="underline"> Here</span>
+        </h1>
+        <p class="herodesc">
+          Premium gym essentials. Better Performance. <br />
+          A healthier YOU.
+        </p>
+        <!-- hero buttons -->
+        <div class="heroButtons">
+          <a href="#" class="heroButton1">Shop Now</a>
+          <a href="#" class="heroButton2">Explore Collection</a>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
