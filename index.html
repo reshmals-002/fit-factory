@@ -32,36 +32,29 @@
         <i class="fa-solid fa-dumbbell"></i>
         <span class="brandName">FIT FACTORY</span>
       </a>
-
+      <!-- hamburger button(responsive)-->
+      <input type="checkbox" id="menuToggle" class="menuToggle" />
+      <label for="menuToggle" class="hamburger" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </label>
       <!-- nav links -->
       <ul class="navLinks">
         <li class="links"><a class="link active" href="#">Home</a></li>
-        <!-- dropdown -->
-        <li class="links dropdown">
-          <a class="link" href="#"
-            >Shop <i class="fa-solid fa-chevron-down"></i
-          ></a>
-          <ul class="dropMenu">
-            <li><a href="#">Creatine</a></li>
-            <li><a href="#">Protein Powder</a></li>
-            <li><a href="#">Hand Gloves</a></li>
-            <li><a href="#">Shaker Bottles</a></li>
-          </ul>
-        </li>
+        <li class="links"><a class="link" href="#shop">Shop</a></li>
         <!-- dropdown -->
         <li class="links dropdown">
           <a class="link" href="#"
             >Categories <i class="fa-solid fa-chevron-down"></i
           ></a>
           <ul class="dropMenu">
-            <li><a href="#">Clothing</a></li>
-            <li><a href="#">Supplements</a></li>
-            <li><a href="#">Accessories</a></li>
-            <li><a href="#">Equipment</a></li>
+            <li><a href="#categories">Clothing</a></li>
+            <li><a href="#categories">Supplements</a></li>
+            <li><a href="#categories">Accessories</a></li>
+            <li><a href="#categories">Equipment</a></li>
           </ul>
         </li>
-        <li class="links"><a class="link" href="#">About</a></li>
-        <li class="links"><a class="link" href="#">Contact</a></li>
+        <li class="links"><a class="link" href="#about">About</a></li>
+        <li class="links"><a class="link" href="#contact">Contact</a></li>
       </ul>
 
       <!-- search box -->
@@ -109,10 +102,156 @@
         </p>
         <!-- hero buttons -->
         <div class="heroButtons">
-          <a href="#" class="heroButton1">Shop Now</a>
-          <a href="#" class="heroButton2">Explore Collection</a>
+          <a href="#shop" class="heroButton1">Shop Now</a>
+          <a href="#categories" class="heroButton2">Explore Collection</a>
         </div>
       </div>
     </section>
+
+    <!-- shop section -->
+    <section class="shop" id="shop">
+      <h2 class="sectionTitle">Shop Now</h2>
+      <p class="sectionSub">Our best sellers, picked for your training.</p>
+
+      <div class="productRow">
+        <!-- product 1 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/creatine.jpeg"
+              alt="Creatine"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Supplements</p>
+              <h3 class="productName">Creatine Monohydrate</h3>
+              <p class="productPrice">₹3300</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 2 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/protein.jpeg"
+              alt="Protein powder"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Supplements</p>
+              <h3 class="productName">Whey Protein Powder</h3>
+              <p class="productPrice">₹4000</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 3 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/gloves.jpeg"
+              alt="Hand gloves"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Accessories</p>
+              <h3 class="productName">Training Hand Gloves</h3>
+              <p class="productPrice">₹1000</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 4 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/shakerBottle.jpeg"
+              alt="Shaker bottle"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Accessories</p>
+              <h3 class="productName">Shaker Bottle</h3>
+              <p class="productPrice">₹800</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- category section -->
+    <section class="categories" id="categories">
+      <h2 class="sectionTitle">Shop by Category</h2>
+      <p class="sectionSub">Find exactly what your workout needs.</p>
+
+      <div class="categoryRow">
+        <!-- clothing -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/clothing.jpeg"
+            alt="Clothing"
+          />
+          <div class="categoryLabel">
+            <span>Clothing</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- supplements -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/supplements.jpeg"
+            alt="Supplements"
+          />
+          <div class="categoryLabel">
+            <span>Supplements</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- accessories -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/accessories.jpeg"
+            alt="Accessories"
+          />
+          <div class="categoryLabel">
+            <span>Accessories</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- equipment -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/equipment.jpeg"
+            alt="Equipment"
+          />
+          <div class="categoryLabel">
+            <span>Equipment</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+      </div>
+    </section>
+
+   
   </body>
 </html>
