@@ -700,11 +700,4 @@ img{
     font-weight: 700;
 }
 
-.demo-disclaimer {
-  margin-top: 20px;
-  padding: 12px 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  font-size: 0.85rem;
-  text-align: center;
-  opacity: 0.8;
-}
+
