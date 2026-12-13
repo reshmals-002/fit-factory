@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitFactory</title>
+
+    <!-- linking css style sheet  -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- favIcon added -->
+    <link rel="icon" href="./images/images.png" />
+
+    <!-- font awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <!-- logo icon and shop name -->
+      <a class="brand" href="#">
+        <i class="fa-solid fa-dumbbell"></i>
+        <span class="brandName">FIT FACTORY</span>
+      </a>
+
+      <!-- hamburger button-responsiveness -->
+      <input type="checkbox" id="menuToggle" class="menuToggle" />
+      <label for="menuToggle" class="hamburger" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <!-- navigation links -->
+      <ul class="navLinks">
+        <li class="links"><a class="link" href="#">Home</a></li>
+        <li class="links"><a class="link" href="#shop">Shop</a></li>
+
+        <!-- dropdown menu -->
+        <li class="linksDropdown">
+          <a class="link" href="#"
+            >Categories <i class="fa-solid fa-chevron-down"></i
+          ></a>
+          <!-- the menu that appears when you hover over categories -->
+          <ul class="dropMenu">
+            <li><a href="#categories">Clothing</a></li>
+            <li><a href="#categories">Supplements</a></li>
+            <li><a href="#categories">Accessories</a></li>
+            <li><a href="#categories">Equipment</a></li>
+          </ul>
+        </li>
+
+        <li class="links"><a class="link" href="#about">About</a></li>
+        <li class="links"><a class="link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- search box -->
+      <form class="searchBox">
+        <input
+          class="searchIn"
+          type="search"
+          placeholder="Search products"
+          aria-label="Search products"
+        />
+        <!-- search button -->
+        <button class="searchButton" type="submit" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <!-- account and cart icons -->
+      <div class="navIcons">
+        <!-- account -->
+        <a href="#" class="navIcon" aria-label="Account"
+          ><i class="fa-regular fa-user"></i
+        ></a>
+        <!-- cart -->
+        <a href="#" class="navIcon" aria-label="Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="heroContent">
+        <!-- small line above the title -->
+        <p class="heroTag">
+          TRAIN <span>•</span> LIFT <span>•</span> LIVE BETTER
+        </p>
+        <!-- main title -->
+        <h1 class="heroTitle">
+          Your <span class="highlight">Fitness</span> Journey <br />
+          Starts <span class="underline"> Here</span>
+        </h1>
+        <!-- short description -->
+        <p class="herodesc">
+          Premium gym essentials. Better Performance. <br />
+          A healthier YOU.
+        </p>
+        <!-- two buttons -->
+        <div class="heroButtons">
+          <a href="#shop" class="heroButton1">Shop Now</a>
+          <a href="#categories" class="heroButton2">Explore Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP SECTION -->
+    <section class="shop" id="shop">
+      <h2 class="sectionTitle">Shop Now</h2>
+      <p class="sectionSub">Our best sellers, picked for your training.</p>
+
+      <!-- product cards -->
+      <div class="productRow">
+        <!-- product 1 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/creatine.jpeg"
+              alt="Creatine"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Supplements</p>
+              <h3 class="productName">Creatine Monohydrate</h3>
+              <p class="productPrice">3300</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 2 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/protein.jpeg"
+              alt="Protein powder"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Supplements</p>
+              <h3 class="productName">Whey Protein Powder</h3>
+              <p class="productPrice">4000</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 3 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/gloves.jpeg"
+              alt="Hand gloves"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Accessories</p>
+              <h3 class="productName">Training Hand Gloves</h3>
+              <p class="productPrice">1000</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- product 4 -->
+        <div class="productCard">
+          <a class="productLink" href="#">
+            <img
+              class="productImg"
+              src="./images/shakerBottle.jpeg"
+              alt="Shaker bottle"
+            />
+            <div class="productInfo">
+              <p class="productCategory">Accessories</p>
+              <h3 class="productName">Shaker Bottle</h3>
+              <p class="productPrice">800</p>
+            </div>
+          </a>
+          <div class="cardBottom">
+            <button class="cartButton">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories" id="categories">
+      <!-- heading and description -->
+      <h2 class="sectionTitle">Shop by Category</h2>
+      <p class="sectionSub">Find exactly what your workout needs.</p>
+
+      <!-- category -->
+      <div class="categoryRow">
+        <!-- clothing -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/clothing.jpeg"
+            alt="Clothing"
+          />
+          <div class="categoryLabel">
+            <span>Clothing</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- supplements -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/supplements.jpeg"
+            alt="Supplements"
+          />
+          <div class="categoryLabel">
+            <span>Supplements</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- accessories -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/accessories.jpeg"
+            alt="Accessories"
+          />
+          <div class="categoryLabel">
+            <span>Accessories</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- equipment -->
+        <a class="categoryTile" href="#">
+          <img
+            class="categoryImg"
+            src="./images/equipment.jpeg"
+            alt="Equipment"
+          />
+          <div class="categoryLabel">
+            <span>Equipment</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="whyUs" id="about">
+      <h2 class="sectionTitle">Why Choose Us</h2>
+      <!-- about paragraph -->
+      <p class="aboutText">
+        Fit Factory is your one-stop store for gym essentials. From supplements
+        and training gear to accessories and equipment, we bring together
+        quality products that help you train harder and recover better. Whether
+        you are just starting out or already deep into your fitness journey, we
+        are here to support every rep.
+      </p>
+
+      <!-- features -->
+      <div class="whyRow">
+        <!-- shipping -->
+        <div class="whyBox">
+          <div class="whyIcon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3 class="whyTitle">Fast Shipping</h3>
+          <p class="whyText">Quick and reliable delivery to your doorstep.</p>
+        </div>
+        <!-- payments -->
+        <div class="whyBox">
+          <div class="whyIcon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 class="whyTitle">Secure Payments</h3>
+          <p class="whyText">Safe checkout with trusted payment options.</p>
+        </div>
+        <!-- support -->
+        <div class="whyBox">
+          <div class="whyIcon"><i class="fa-solid fa-headset"></i></div>
+          <h3 class="whyTitle">24/7 Support</h3>
+          <p class="whyText">Our team is here to help whenever you need us.</p>
+        </div>
+        <!-- quality -->
+        <div class="whyBox">
+          <div class="whyIcon"><i class="fa-solid fa-star"></i></div>
+          <h3 class="whyTitle">Premium Quality</h3>
+          <p class="whyText">Carefully picked products built to last.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+      <h2 class="sectionTitle">Contact Us</h2>
+      <p class="sectionSub">
+        Questions about an order or a product? Send us a message.
+      </p>
+
+      <div class="contactRow">
+        <!-- store details -->
+        <div class="contactInfo">
+          <!-- address -->
+          <div class="infoItem">
+            <div class="infoIcon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h3 class="infoTitle">Address</h3>
+              <p class="infoText">FitFactory, Parippally, Kollam, Kerala</p>
+            </div>
+          </div>
+          <!-- phone -->
+          <div class="infoItem">
+            <div class="infoIcon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <h3 class="infoTitle">Phone</h3>
+              <p class="infoText">
+                <a href="tel:+919000000000">+91 9000000000</a>
+              </p>
+            </div>
+          </div>
+          <!-- email -->
+          <div class="infoItem">
+            <div class="infoIcon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h3 class="infoTitle">Email</h3>
+              <p class="infoText">
+                <a href="#" target="_blank">
+                  support@fitfactory.com
+                </a>
+              </p>
+            </div>
+          </div>
+          <!-- instagram -->
+          <div class="infoItem">
+            <div class="infoIcon"><i class="fa-brands fa-instagram"></i></div>
+            <div>
+              <h3 class="infoTitle">Instagram</h3>
+              <p class="infoText">
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >@_fit.factory_</a
+                >
+              </p>
+            </div>
+          </div>
+          <!-- support hours -->
+          <div class="infoItem">
+            <div class="infoIcon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h3 class="infoTitle">Support Hours</h3>
+              <p class="infoText">Mon to Sat, 9 AM to 6 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- message submission form -->
+        <form class="contactForm">
+          <input
+            class="formInput"
+            type="text"
+            name="name"
+            placeholder="Your name"
+            aria-label="Your name"
+            required
+          />
+          <input
+            class="formInput"
+            type="email"
+            name="email"
+            placeholder="Your email"
+            aria-label="Your email"
+            required
+          />
+          <textarea
+            class="formMessage"
+            name="message"
+            placeholder="Your message"
+            aria-label="Your message"
+            required
+          ></textarea>
+          <button class="formButton" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footerRow">
+        <!-- brand column -->
+        <div class="footerBrand">
+          <a class="footerLogo" href="#">
+            <i class="fa-solid fa-dumbbell"></i>
+            <span>FIT FACTORY</span>
+          </a>
+          <p class="footerText">
+            Premium gym essentials for a better you. Based in Parippally,
+            Kollam, Kerala.
+          </p>
+          <!-- social media icons -->
+          <div class="footerSocial">
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://web.whatsapp.com/"
+              target="_blank"
+              rel="noopener"
+              aria-label="WhatsApp"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- quick links column -->
+        <div class="footerCol">
+          <h3 class="footerTitle">Quick Links</h3>
+          <ul class="footerList">
+            <li><a href="#">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- categories column -->
+        <div class="footerCol">
+          <h3 class="footerTitle">Categories</h3>
+          <ul class="footerList">
+            <li><a href="#categories">Clothing</a></li>
+            <li><a href="#categories">Supplements</a></li>
+            <li><a href="#categories">Accessories</a></li>
+            <li><a href="#categories">Equipment</a></li>
+          </ul>
+        </div>
+
+        <!-- latest info column -->
+        <div class="footerCol">
+          <h3 class="footerTitle">Newsletter</h3>
+          <p class="footerText">Get new arrivals and offers in your inbox.</p>
+          <form class="newsForm">
+            <input
+              class="newsInput"
+              type="email"
+              name="newsletterEmail"
+              placeholder="Your email"
+              aria-label="Your email"
+              required
+            />
+            <button class="newsButton" type="submit" aria-label="Subscribe">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- copyright and credit -->
+      <p class="copyright">
+        &copy; 2026 FitFactory. All rights reserved.
+        <span class="designedBy">Designed by Reshma</span>
+      </p>
+    </footer>
+  </body>
+</html>
