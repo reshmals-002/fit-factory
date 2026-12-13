@@ -208,22 +208,7 @@ img{
 .highlight{
     color: var(--deep);
 }
-/* line-"Here" */
-.underline{
-    position: relative;
-    display: inline-block;
-}
-.underline::after{
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -10px;
-    width: 85%;
-    height: 6px;
-    border-radius: 6px;
-    background: var(--deep);
-    transform: rotate(-1deg);
-}
+
 /* description */
 .herodesc{
     font-size: 20px;
